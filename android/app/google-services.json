@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824001532171",
+    "project_id": "ujian-praktikum-206e6",
+    "storage_bucket": "ujian-praktikum-206e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824001532171:android:40a47060a3b3b0b8cfd20e",
+        "android_client_info": {
+          "package_name": "com.example.ujianpraktikum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDN2c-gnV2wgF7tCgKJ1qupQOTYs4L4M2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
